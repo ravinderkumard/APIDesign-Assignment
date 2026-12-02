@@ -1,0 +1,5 @@
+TotalCharges_level,customers,min_value,max_value,churn_rate_pct
+Low,1762,0.0,398.55,43.25
+Medium,1760,399.25,1394.55,25.4
+High,1760,1395.05,3784.0,23.01
+Very high,1761,3789.2,8684.8,14.48

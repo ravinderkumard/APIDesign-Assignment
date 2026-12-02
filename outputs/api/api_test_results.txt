@@ -1,0 +1,20 @@
+#   Test                                Request                       Expected  Actual  Result
+
+Success cases
+1   Count flows                         POST /flows/count             200       200     PASS
+2   Filter flows by name                POST /flows/filter            200       200     PASS
+3   Filter deployments of the flow      POST /deployments/filter      200       200     PASS
+4   Filter latest completed flow runs   POST /flow_runs/filter        200       200     PASS
+5   Get flow by ID                      GET /flows/<id>               200       200     PASS
+6   Get deployment by ID                GET /deployments/<id>         200       200     PASS
+7   Get flow run by ID                  GET /flow_runs/<id>           200       200     PASS
+8   Filter task runs of the flow run    POST /task_runs/filter        200       200     PASS
+9   Filter logs of the flow run         POST /logs/filter             200       200     PASS
+
+Error cases
+1   Wrong API key                       POST /flows/count             401       401     PASS
+2   No API key                          POST /flows/count             401       401     PASS
+3   Flow ID that does not exist         GET /flows/<id>               404       404     PASS
+4   Invalid request body                POST /flow_runs/filter        422       422     PASS
+
+13 of 13 tests passed

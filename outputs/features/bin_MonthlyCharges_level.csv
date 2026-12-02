@@ -1,0 +1,5 @@
+MonthlyCharges_level,customers,min_value,max_value,churn_rate_pct
+Low,1762,18.25,35.5,11.24
+Medium,1766,35.55,70.35,24.58
+High,1757,70.4,89.85,37.51
+Very high,1758,89.9,118.75,32.88
