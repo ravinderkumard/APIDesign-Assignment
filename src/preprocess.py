@@ -7,7 +7,7 @@ import pandas as pd
 
 from ingest import load_data
 
-OUTPUT_DIR = Path(__file__).parent / "data" / "processed"
+OUTPUT_DIR = Path(__file__).parent.parent / "data" / "processed"
 
 # SeniorCitizen is stored as 0/1 but is a category, so it is not listed here.
 NUMERIC_COLS = ["tenure", "MonthlyCharges", "TotalCharges"]

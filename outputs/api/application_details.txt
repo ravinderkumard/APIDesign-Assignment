@@ -18,11 +18,11 @@ Application details from the Prefect Cloud API
 3. Flow runs
     Runs by state:
     [POST /flow_runs/count -> HTTP 200]
-      COMPLETED  66
+      COMPLETED  270
     [POST /flow_runs/count -> HTTP 200]
-      RUNNING    0
+      RUNNING    1
     [POST /flow_runs/count -> HTTP 200]
-      SCHEDULED  62
+      SCHEDULED  60
     [POST /flow_runs/count -> HTTP 200]
       FAILED     0
     [POST /flow_runs/count -> HTTP 200]
@@ -31,26 +31,26 @@ Application details from the Prefect Cloud API
 
     Latest completed runs:
       Name                    Started                   Seconds
-      shiny-kiwi              2026-12-02 03:56:34 UTC   16.2
-      roaring-caribou         2026-12-02 03:57:09 UTC   16.0
-      vivacious-ladybug       2026-12-02 03:46:51 UTC   16.3
-      rousing-magpie          2026-12-02 03:44:47 UTC   15.8
-      real-sponge             2026-12-02 03:42:47 UTC   16.5
+      knowing-squirrel        2026-12-02 10:38:39 UTC   15.6
+      inquisitive-herring     2026-12-02 10:36:11 UTC   15.8
+      jolly-kudu              2026-12-02 10:35:45 UTC   16.6
+      slim-axolotl            2026-12-02 10:34:29 UTC   15.9
+      ruddy-vulture           2026-12-02 10:32:30 UTC   16.1
 
-4. Task runs of the latest completed run (shiny-kiwi)
+4. Task runs of the latest completed run (knowing-squirrel)
     [POST /task_runs/filter -> HTTP 200]
       Task                  State       Seconds
-      ingest-data-a42       COMPLETED   0.0
-      preprocess-data-e14   COMPLETED   0.1
-      eda-correlation-355   COMPLETED   0.9
-      eda-features-625      COMPLETED   11.9
-      eda-charts-514        COMPLETED   1.6
+      ingest-data-c4c       COMPLETED   0.0
+      preprocess-data-fa7   COMPLETED   0.1
+      eda-correlation-87f   COMPLETED   0.9
+      eda-features-585      COMPLETED   11.8
+      eda-charts-ce9        COMPLETED   1.5
 
-5. Key log messages from shiny-kiwi
+5. Key log messages from knowing-squirrel
     [POST /logs/filter -> HTTP 200]
-      03:56:36  Loaded 7043 rows and 21 columns from WA_Fn-UseC_-Telco-Customer-Churn.csv
-      03:56:36  TotalCharges: filled 11 values with 0 (tenure = 0)
-      03:56:48  Model test ROC AUC: 0.844
-      03:56:48  Top 5 features by importance: {'Contract': 0.0482, 'tenure': 0.0255, 'TotalCharges': 0.0159, 'Intern
-      03:56:50  Pipeline finished: {'rows': 7043, 'columns': 21, 'churn_rate_pct': 26.54}
+      10:38:40  Loaded 7043 rows and 21 columns from WA_Fn-UseC_-Telco-Customer-Churn.csv
+      10:38:40  TotalCharges: filled 11 values with 0 (tenure = 0)
+      10:38:53  Model test ROC AUC: 0.844
+      10:38:53  Top 5 features by importance: {'Contract': 0.0482, 'tenure': 0.0255, 'TotalCharges': 0.0159, 'Intern
+      10:38:54  Pipeline finished: {'rows': 7043, 'columns': 21, 'churn_rate_pct': 26.54}
     (5 of 55 log lines shown)

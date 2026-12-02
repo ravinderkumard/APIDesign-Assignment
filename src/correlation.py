@@ -20,7 +20,7 @@ import seaborn as sns
 from preprocess import NUMERIC_COLS, OUTPUT_DIR
 
 CLEANED_PATH = OUTPUT_DIR / "churn_cleaned.csv"
-REPORT_DIR = Path(__file__).parent / "outputs" / "correlation"
+REPORT_DIR = Path(__file__).parent.parent / "outputs" / "correlation"
 TARGET = "Churn"
 
 logger = logging.getLogger("correlation")

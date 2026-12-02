@@ -5,6 +5,11 @@ ingest -> preprocess -> correlation -> features -> visualize
 
 import logging
 import os
+import sys
+from pathlib import Path
+
+# The pipeline steps live in the src folder.
+sys.path.insert(0, str(Path(__file__).parent / "src"))
 
 # Send the scripts' own log messages to Prefect, so they appear on the
 # dashboard. This must be set before Prefect is imported.

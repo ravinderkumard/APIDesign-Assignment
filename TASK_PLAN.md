@@ -33,11 +33,11 @@ Task 21 is spare time and has no estimated hours.
 
 | # | Task | Completion time | Status | Notes |
 |---|---|---|---|---|
-| 4 | 1.2: Choose and ingest the dataset, and record its source and size | 30 Nov (1 h) | ✅ | `ingest.py`: Telco Customer Churn, 7,043 rows, 21 columns |
-| 5 | 1.3: Show summary statistics and data types, check and impute missing values, normalize | 1 Dec (3 h) | ✅ | `preprocess.py` → `data/processed/` |
-| 6 | 1.4: Analyze correlations, including categorical features | 1 Dec (2 h) | ✅ | `correlation.py` → `outputs/correlation/` |
-| 7 | 1.4: Do binning, encoding and feature importance | 1 Dec (2 h) | ✅ | `features.py` → `outputs/features/`, test ROC AUC 0.844 |
-| 8 | 1.4: Create univariate and bivariate charts and write up the findings | 1 Dec (2 h) | ✅ | `visualize.py` → `outputs/eda/`. Findings written in the Claude chat; copy into the report after group review. |
+| 4 | 1.2: Choose and ingest the dataset, and record its source and size | 30 Nov (1 h) | ✅ | `src/ingest.py`: Telco Customer Churn, 7,043 rows, 21 columns |
+| 5 | 1.3: Show summary statistics and data types, check and impute missing values, normalize | 1 Dec (3 h) | ✅ | `src/preprocess.py` → `data/processed/` |
+| 6 | 1.4: Analyze correlations, including categorical features | 1 Dec (2 h) | ✅ | `src/correlation.py` → `outputs/correlation/` |
+| 7 | 1.4: Do binning, encoding and feature importance | 1 Dec (2 h) | ✅ | `src/features.py` → `outputs/features/`, test ROC AUC 0.844 |
+| 8 | 1.4: Create univariate and bivariate charts and write up the findings | 1 Dec (2 h) | ✅ | `src/visualize.py` → `outputs/eda/`. Findings written in the Claude chat; copy into the report after group review. |
 | 9 | 1.5: Turn ingestion, preprocessing and EDA into Prefect tasks and a flow | 2 Dec (3 h) | ✅ | `flow.py`: 5 tasks, runs locally in about 16 s |
 | 10 | 1.5: Add logging for every step, including errors | 2 Dec (1 h) | ✅ | Script log messages and failure messages reach Prefect. Checked on a local Prefect server; still to be seen on Prefect Cloud. |
 | 11 | 1.5: Deploy to run every 2 minutes | 2 Dec (2 h) | ✅ | `deploy.py` is running against Prefect Cloud (workspace `group61-bits-sem3/default`). First runs completed 2 minutes apart. |
@@ -65,12 +65,12 @@ Task 21 is spare time and has no estimated hours.
 
 Tick each one once the screenshot is saved.
 
-- [ ] Task 4: Kaggle dataset page and `ingest.py` output
+- [ ] Task 4: Kaggle dataset page and `src/ingest.py` output
 - [ ] Task 5: data types, missing-value checks, statistics, normalization and imputation log
 - [ ] Task 6: Pearson and Cramér's V heatmaps, and associations with churn
 - [ ] Task 7: bin tables, encoded rows, bin and importance charts, model scores
 - [ ] Task 8: univariate and bivariate charts
-- [x] Task 12: consecutive runs and logs on the cloud dashboard (`Task12-SS1.png` to `Task12-SS4.png`)
+- [x] Task 12: consecutive runs and logs on the cloud dashboard (`screenshots/Task12-SS1.png` to `Task12-SS4.png`)
 - [ ] Tasks 14–16: API script output, Postman requests, responses and status codes
 
 ## Running the completed steps
@@ -78,11 +78,11 @@ Tick each one once the screenshot is saved.
 Run these from the `APIDesign-Assignment` folder, in this order:
 
 ```bash
-.venv/bin/python ingest.py
-.venv/bin/python preprocess.py
-.venv/bin/python correlation.py
-.venv/bin/python features.py
-.venv/bin/python visualize.py
+.venv/bin/python src/ingest.py
+.venv/bin/python src/preprocess.py
+.venv/bin/python src/correlation.py
+.venv/bin/python src/features.py
+.venv/bin/python src/visualize.py
 ```
 
 Or run all of them as one Prefect flow:

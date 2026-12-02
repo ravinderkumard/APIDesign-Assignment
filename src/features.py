@@ -20,7 +20,7 @@ from sklearn.preprocessing import OneHotEncoder
 from preprocess import NUMERIC_COLS, OUTPUT_DIR
 
 CLEANED_PATH = OUTPUT_DIR / "churn_cleaned.csv"
-REPORT_DIR = Path(__file__).parent / "outputs" / "features"
+REPORT_DIR = Path(__file__).parent.parent / "outputs" / "features"
 TARGET = "Churn"
 BIN_COLS = ["tenure_group", "MonthlyCharges_level", "TotalCharges_level"]
 LEVELS = ["Low", "Medium", "High", "Very high"]

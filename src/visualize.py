@@ -14,7 +14,7 @@ import seaborn as sns
 from preprocess import NUMERIC_COLS, OUTPUT_DIR
 
 CLEANED_PATH = OUTPUT_DIR / "churn_cleaned.csv"
-REPORT_DIR = Path(__file__).parent / "outputs" / "eda"
+REPORT_DIR = Path(__file__).parent.parent / "outputs" / "eda"
 TARGET = "Churn"
 CHURN_ORDER = ["No", "Yes"]
 CHURN_COLORS = {"No": "#4C72B0", "Yes": "#DD8452"}

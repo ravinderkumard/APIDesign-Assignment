@@ -56,11 +56,11 @@ Windows users: use `.venv\Scripts\python` and `.venv\Scripts\pip` in place of `.
 
 | File | Purpose |
 |---|---|
-| `ingest.py` | Load the CSV and report its size and quality. |
-| `preprocess.py` | Data types, summary statistics, missing values, imputation, normalisation. Writes `data/processed/`. |
-| `correlation.py` | Correlation analysis, including categorical features. Writes `outputs/correlation/`. |
-| `features.py` | Binning, encoding and feature importance. Writes `outputs/features/`. |
-| `visualize.py` | Univariate and bivariate charts. Writes `outputs/eda/`. |
+| `src/ingest.py` | Load the CSV and report its size and quality. |
+| `src/preprocess.py` | Data types, summary statistics, missing values, imputation, normalisation. Writes `data/processed/`. |
+| `src/correlation.py` | Correlation analysis, including categorical features. Writes `outputs/correlation/`. |
+| `src/features.py` | Binning, encoding and feature importance. Writes `outputs/features/`. |
+| `src/visualize.py` | Univariate and bivariate charts. Writes `outputs/eda/`. |
 | `flow.py` | The Prefect flow `churn-data-pipeline`: five tasks that call the scripts above, with logging. |
 | `deploy.py` | Serves the flow on Prefect Cloud every 2 minutes. |
 | `api_client.py` | Reads the credentials, builds the API client, and checks authentication. |
@@ -68,6 +68,7 @@ Windows users: use `.venv\Scripts\python` and `.venv\Scripts\pip` in place of `.
 | `api_test_cases.py` | The 13 API test cases, defined once. |
 | `run_api_tests.py` | Runs those tests from Python. |
 | `build_postman_collection.py` | Builds the Postman files in `postman/` from the same test cases. |
+| `screenshots/` | Report screenshots: `Task12-*` (cloud dashboard) and `Task16-*` (Postman). |
 | `data/` | Raw CSV and the processed files. |
 | `outputs/` | Tables, charts and API results. |
 
@@ -76,11 +77,11 @@ Windows users: use `.venv\Scripts\python` and `.venv\Scripts\pip` in place of `.
 ### 1. The pipeline steps, one by one
 
 ```bash
-.venv/bin/python ingest.py
-.venv/bin/python preprocess.py
-.venv/bin/python correlation.py
-.venv/bin/python features.py
-.venv/bin/python visualize.py
+.venv/bin/python src/ingest.py
+.venv/bin/python src/preprocess.py
+.venv/bin/python src/correlation.py
+.venv/bin/python src/features.py
+.venv/bin/python src/visualize.py
 ```
 
 Run them in this order, because each step uses the output of the one before.
@@ -148,5 +149,5 @@ Expected status codes: all 9 success cases return 200. The 4 error cases return 
 ## Notes for the team
 
 - Do not commit `.env`, `.venv/` or any screenshot that shows a key.
-- Screenshots for the report are named `Task12-SS*.png` (cloud dashboard) and `Task16-SS*.png` (Postman). The tracker lists which ones are still needed.
+- Screenshots for the report are named `screenshots/Task12-SS*.png` (cloud dashboard) and `screenshots/Task16-SS*.png` (Postman). The tracker lists which ones are still needed.
 - Submission: one member uploads `<groupid>.docx` or `<groupid>.pdf` with the screenshots, explanations and each member's contribution, plus a Google Drive link to the demo video.
