@@ -143,8 +143,3 @@ Expected status codes: all 9 success cases return 200. The 4 error cases return 
 | A warning that `.env` is readable by others | Run `chmod 600 .env`. |
 | Postman returns 401 on every request | The `api_key` environment value is empty, or the environment is not selected. |
 | Gaps in the run history | `deploy.py` was stopped, or the computer slept. |
-
-## Notes for the team
-
-- Do not commit `.env`, `.venv/` or any screenshot that shows a key.
-- Submission: one member uploads `<groupid>.docx` or `<groupid>.pdf` with the screenshots, explanations and each member's contribution, plus a Google Drive link to the demo video.
