@@ -130,7 +130,7 @@ Expected status codes: all 9 success cases return 200. The 4 error cases return 
 - **Data quality:** `TotalCharges` has 11 blank values, all for customers with `tenure = 0`. They are filled with 0.
 - **Churn rate:** 26.54%.
 - **Feature importance:** a random forest scores a test ROC AUC of 0.844. Importance is measured by permutation on a held-out 20% split.
-- **Pipeline reliability:** more than 60 consecutive scheduled runs completed with 0 failures.
+- **Pipeline reliability:** more than 327 consecutive scheduled runs completed with 0 failures.
 
 ## Troubleshooting
 
@@ -147,5 +147,4 @@ Expected status codes: all 9 success cases return 200. The 4 error cases return 
 ## Notes for the team
 
 - Do not commit `.env`, `.venv/` or any screenshot that shows a key.
-- Screenshots for the report are named `screenshots/Task12-SS*.png` (cloud dashboard) and `screenshots/Task16-SS*.png` (Postman). The tracker lists which ones are still needed.
 - Submission: one member uploads `<groupid>.docx` or `<groupid>.pdf` with the screenshots, explanations and each member's contribution, plus a Google Drive link to the demo video.
