@@ -7,7 +7,6 @@ This project does two things:
 1. **Data pipeline (10 marks):** ingest, clean, analyse and visualise the Telco Customer Churn dataset. The steps run as a Prefect flow, scheduled every 2 minutes on Prefect Cloud, with logs on the cloud dashboard.
 2. **API access (5 marks):** use the Prefect Cloud REST API to read details about that pipeline, and test the API in Postman.
 
-The task tracker is in [TASK_PLAN.md](TASK_PLAN.md).
 
 ## The business problem
 
@@ -68,7 +67,6 @@ Windows users: use `.venv\Scripts\python` and `.venv\Scripts\pip` in place of `.
 | `api_test_cases.py` | The 13 API test cases, defined once. |
 | `run_api_tests.py` | Runs those tests from Python. |
 | `build_postman_collection.py` | Builds the Postman files in `postman/` from the same test cases. |
-| `screenshots/` | Report screenshots: `Task12-*` (cloud dashboard) and `Task16-*` (Postman). |
 | `data/` | Raw CSV and the processed files. |
 | `outputs/` | Tables, charts and API results. |
 
